@@ -1,0 +1,6 @@
+target/
+cookies.txt
+.DS_Store
+*.log
+.vscode/
+.idea/

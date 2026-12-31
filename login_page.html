@@ -1,0 +1,49 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - GoRide</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">GoRide</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/register">Sign Up</a>
+        </div>
+    </nav>
+
+    <div class="form-container">
+        <h2>Welcome</h2>
+        
+        
+
+        
+
+        <form action="/login" method="post">
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="text" name="username" required>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" name="password" required>
+            </div>
+            <!-- CSRF Token -->
+            <input type="hidden" name="_csrf" value="x9aevhUKJZL66j90NqwTwSKoUQAQrIVWJCUvqaajE4IeW4YfpOD_jHE-RPPX0wYXAYEnokHMfGJ2mb17FRcZnpCTJrZ8OOIo"/>
+            
+            <button type="submit" class="btn-primary">Sign In</button>
+            <p style="text-align: center; margin-top: 1rem; color: var(--text-secondary);">
+                Don't have an account? <a href="/register" style="color: var(--text-primary);">Create one</a>
+            </p>
+        </form>
+    </div>
+
+</body>
+</html>
